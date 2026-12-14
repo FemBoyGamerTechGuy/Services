@@ -258,6 +258,16 @@ summary:focus-visible,
   color: var(--text-dim);
 }
 .qa-card { border-color: var(--accent-strong); }
+.card-group-title {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.15rem;
+}
+.qa-quote {
+  margin: 1rem 0 0.5rem;
+  font-style: italic;
+  color: var(--text-dim);
+  max-width: 46rem;
+}
 
 /* Add-ons after delivery */
 .addons {
@@ -329,6 +339,11 @@ summary:focus-visible,
   padding-left: 1.25rem;
 }
 .terms-list li { margin-bottom: 0.5rem; }
+.terms-group-title {
+  margin: 1.75rem 0 0.5rem;
+  font-size: 1.1rem;
+}
+.terms-group-title:first-of-type { margin-top: 0.5rem; }
 
 /* Samples */
 .sample-cards { margin-top: 1rem; }
