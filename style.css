@@ -259,6 +259,31 @@ summary:focus-visible,
 }
 .qa-card { border-color: var(--accent-strong); }
 
+/* Add-ons after delivery */
+.addons {
+  margin-top: 2rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  padding: 1.25rem;
+  max-width: 46rem;
+}
+.addons-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+.addons-list {
+  margin: 0 0 0.75rem;
+  padding-left: 1.25rem;
+}
+.addons-list li { margin-bottom: 0.4rem; }
+.addons-note {
+  margin: 0.4rem 0 0;
+  color: var(--text-dim);
+  font-size: 0.95rem;
+}
+
 /* Steps */
 .steps {
   margin: 0;
@@ -318,6 +343,12 @@ summary:focus-visible,
   text-decoration: underline;
 }
 .sample-card .card-desc { flex: none; }
+.more-links {
+  margin: 1.25rem 0 0;
+  color: var(--text-dim);
+  font-size: 0.95rem;
+}
+.more-links a { color: var(--link); }
 
 /* FAQ */
 .faq-list { max-width: 46rem; }
