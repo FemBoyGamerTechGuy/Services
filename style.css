@@ -42,6 +42,68 @@
   }
 }
 
+/* Manual theme override set by the theme toggle (see script.js). */
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f8f9fc;
+  --bg-alt: #eef1f7;
+  --card: #ffffff;
+  --card-alt: #f3f5fa;
+  --text: #1c2333;
+  --text-dim: #4d5872;
+  --accent: #2d5be3;
+  --accent-strong: #1f47b8;
+  --border: #d6dced;
+  --focus-ring: #1f47b8;
+  --link: #1f47b8;
+  --btn-primary-bg: #1f47b8;
+  --btn-primary-text: #ffffff;
+  --btn-secondary-bg: transparent;
+  --btn-secondary-text: #1f47b8;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #10141b;
+  --bg-alt: #161b24;
+  --card: #1b2130;
+  --card-alt: #202739;
+  --text: #e8ecf4;
+  --text-dim: #aab3c5;
+  --accent: #7aa2ff;
+  --accent-strong: #5b87e8;
+  --border: #2c3547;
+  --focus-ring: #9db8ff;
+  --link: #8fb5ff;
+  --btn-primary-bg: #7aa2ff;
+  --btn-primary-text: #10141b;
+  --btn-secondary-bg: transparent;
+  --btn-secondary-text: #a8c2ff;
+}
+
+/* Header toggle buttons (theme + language). */
+.header-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.toggle-btn {
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.toggle-btn:hover, .toggle-btn:focus-visible {
+  border-color: var(--accent);
+  color: var(--link);
+}
+
 html { scroll-behavior: smooth; }
 
 body {

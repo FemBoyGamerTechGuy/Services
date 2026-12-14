@@ -10,24 +10,38 @@
 <title>FemBoyGamerTechGuy: AI-assisted software and QA testing</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='0.9em'%20font-size='90'%3E%F0%9F%9B%A0%EF%B8%8F%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<script>
+// Applies the saved theme before the page paints, to avoid a flash.
+// Local only; safe to fail (falls back to the system theme).
+try {
+  var savedTheme = localStorage.getItem("fbgt-theme");
+  if (savedTheme === "light" || savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", savedTheme);
+  }
+} catch (e) { /* ignore */ }
+</script>
 <script src="script.js" defer></script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main" data-ro="Sari la conținutul principal">Skip to main content</a>
 
 <header class="site-header">
   <div class="wrap header-inner">
     <p class="site-name"><a href="#hero">FemBoyGamerTechGuy</a></p>
-    <nav aria-label="Site sections">
+    <nav aria-label="Site sections" data-ro-aria="Secțiunile site-ului">
       <ul class="nav-list">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#delivery-times">Delivery times</a></li>
-        <li><a href="#how-it-works">How it works</a></li>
-        <li><a href="#samples">Samples</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#services" data-ro="Servicii">Services</a></li>
+        <li><a href="#delivery-times" data-ro="Termene de livrare">Delivery times</a></li>
+        <li><a href="#how-it-works" data-ro="Cum funcționează">How it works</a></li>
+        <li><a href="#samples" data-ro="Exemple">Samples</a></li>
+        <li><a href="#faq" data-ro="Întrebări frecvente">FAQ</a></li>
+        <li><a href="#contact" data-ro="Contact">Contact</a></li>
       </ul>
     </nav>
+    <div class="header-controls">
+      <button type="button" class="toggle-btn" id="themeToggle" hidden>Theme</button>
+      <button type="button" class="toggle-btn" id="langToggle" hidden>RO</button>
+    </div>
   </div>
 </header>
 
@@ -35,263 +49,260 @@
 
   <section class="hero" id="hero" aria-labelledby="hero-title">
     <div class="wrap">
-      <h1 id="hero-title">FemBoyGamerTechGuy: AI-assisted software and QA testing</h1>
-      <p class="pitch">Tell me what you need. I build it with AI tools and test it by hand before I send it.</p>
-      <p class="sub">AI-assisted development: I write detailed specs and direct AI coding tools to build the software, then test every build by hand. I don't write code by hand.</p>
-      <p class="meta-line">Freelancer based in Romania. I take requests in English and Romanian.</p>
+      <h1 id="hero-title" data-ro="FemBoyGamerTechGuy: software asistat de AI și testare QA">FemBoyGamerTechGuy: AI-assisted software and QA testing</h1>
+      <p class="pitch" data-ro="Spune-mi ce ai nevoie. Îl construiesc cu instrumente AI și îl testez manual înainte să ți-l trimit.">Tell me what you need. I build it with AI tools and test it by hand before I send it.</p>
+      <p class="sub" data-ro="Dezvoltare asistată de AI: scriu specificații detaliate și direcționez instrumente AI de programare să construiască software-ul, apoi testez manual fiecare versiune. Nu scriu cod manual.">AI-assisted development: I write detailed specs and direct AI coding tools to build the software, then test every build by hand. I don't write code by hand.</p>
+      <p class="meta-line" data-ro="Freelancer din România. Accept cereri în engleză și română.">Freelancer based in Romania. I take requests in English and Romanian.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#services">See prices</a>
-        <a class="btn btn-secondary" data-mailto href="#contact">Request a job</a>
+        <a class="btn btn-primary" href="#services" data-ro="Vezi prețurile">See prices</a>
+        <a class="btn btn-secondary" data-mailto href="#contact" data-ro="Cere un proiect">Request a job</a>
       </div>
     </div>
   </section>
 
   <section class="section" id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <h2 id="services-title">Services and prices</h2>
-      <p class="section-intro">What I can build: software, scripts, websites, Linux tools, Windows tools and more. Ask me. If I can't build it, I'll tell you before you pay anything.</p>
+      <h2 id="services-title" data-ro="Servicii și prețuri">Services and prices</h2>
+      <p class="section-intro" data-ro="Ce pot construi: software, scripturi, site-uri, instrumente pentru Linux, instrumente pentru Windows și altele. Întreabă-mă. Dacă nu pot construi ceva, îți spun înainte să plătești orice.">What I can build: software, scripts, websites, Linux tools, Windows tools and more. Ask me. If I can't build it, I'll tell you before you pay anything.</p>
       <div class="cards">
 
         <article class="card">
-          <h3 class="card-title">Tier 1</h3>
+          <h3 class="card-title" data-ro="Nivel 1">Tier 1</h3>
           <p class="price">€30</p>
-          <p class="card-desc">Simple scripts and simple websites. You get the first working version — not polished or hardened.</p>
+          <p class="card-desc" data-ro="Scripturi simple și site-uri simple. Primești prima versiune funcțională — nefinisată și nesecurizată.">Simple scripts and simple websites. You get the first working version — not polished or hardened.</p>
           <ul class="includes">
-            <li>A working delivery</li>
-            <li>Up to 2 rounds of fixes inside the agreed scope</li>
-            <li>New features are extra</li>
+            <li data-ro="O livrare funcțională">A working delivery</li>
+            <li data-ro="Până la 2 runde de corectări în cadrul domeniului agreat">Up to 2 rounds of fixes inside the agreed scope</li>
+            <li data-ro="Funcționalitățile noi se plătesc extra">New features are extra</li>
           </ul>
-          <p class="deposit">Delivery: up to 2 days.</p>
-          <p class="deposit">Deposit: €10</p>
+          <p class="deposit" data-ro="Livrare: până la 2 zile.">Delivery: up to 2 days.</p>
+          <p class="deposit" data-ro="Avans: €10">Deposit: €10</p>
         </article>
 
         <article class="card">
-          <h3 class="card-title">Tier 2</h3>
+          <h3 class="card-title" data-ro="Nivel 2">Tier 2</h3>
           <p class="price">€60</p>
-          <p class="card-desc">Decent tools, apps and scripts.</p>
+          <p class="card-desc" data-ro="Instrumente, aplicații și scripturi decente.">Decent tools, apps and scripts.</p>
           <ul class="includes">
-            <li>A working delivery</li>
-            <li>Up to 2 rounds of fixes inside the agreed scope</li>
-            <li>New features are extra</li>
+            <li data-ro="O livrare funcțională">A working delivery</li>
+            <li data-ro="Până la 2 runde de corectări în cadrul domeniului agreat">Up to 2 rounds of fixes inside the agreed scope</li>
+            <li data-ro="Funcționalitățile noi se plătesc extra">New features are extra</li>
           </ul>
-          <p class="deposit">Delivery: up to 4 days.</p>
-          <p class="deposit">Deposit: €20</p>
+          <p class="deposit" data-ro="Livrare: până la 4 zile.">Delivery: up to 4 days.</p>
+          <p class="deposit" data-ro="Avans: €20">Deposit: €20</p>
         </article>
 
         <article class="card">
-          <h3 class="card-title">Tier 3</h3>
+          <h3 class="card-title" data-ro="Nivel 3">Tier 3</h3>
           <p class="price">€100</p>
-          <p class="card-desc">Polished websites and fully working apps.</p>
+          <p class="card-desc" data-ro="Site-uri finisate și aplicații complet funcționale.">Polished websites and fully working apps.</p>
           <ul class="includes">
-            <li>A working delivery</li>
-            <li>Up to 2 rounds of fixes inside the agreed scope</li>
-            <li>New features are extra</li>
+            <li data-ro="O livrare funcțională">A working delivery</li>
+            <li data-ro="Până la 2 runde de corectări în cadrul domeniului agreat">Up to 2 rounds of fixes inside the agreed scope</li>
+            <li data-ro="Funcționalitățile noi se plătesc extra">New features are extra</li>
           </ul>
-          <p class="deposit">Delivery: up to 6 days.</p>
-          <p class="deposit">Deposit: €35</p>
+          <p class="deposit" data-ro="Livrare: până la 6 zile.">Delivery: up to 6 days.</p>
+          <p class="deposit" data-ro="Avans: €35">Deposit: €35</p>
         </article>
 
         <article class="card">
-          <h3 class="card-title">Tier 4</h3>
+          <h3 class="card-title" data-ro="Nivel 4">Tier 4</h3>
           <p class="price">€200</p>
-          <p class="card-desc">Games. Game assets are made by me with AI tools or supplied by you.</p>
+          <p class="card-desc" data-ro="Jocuri. Elementele grafice ale jocurilor sunt create de mine cu instrumente AI sau furnizate de tine.">Games. Game assets are made by me with AI tools or supplied by you.</p>
           <ul class="includes">
-            <li>A working delivery</li>
-            <li>Up to 2 rounds of fixes inside the agreed scope</li>
-            <li>New features are extra</li>
+            <li data-ro="O livrare funcțională">A working delivery</li>
+            <li data-ro="Până la 2 runde de corectări în cadrul domeniului agreat">Up to 2 rounds of fixes inside the agreed scope</li>
+            <li data-ro="Funcționalitățile noi se plătesc extra">New features are extra</li>
           </ul>
-          <p class="deposit">Delivery: agreed in writing with the scope.</p>
-          <p class="deposit">Deposit: €70</p>
+          <p class="deposit" data-ro="Livrare: se stabilește în scris odată cu domeniul.">Delivery: agreed in writing with the scope.</p>
+          <p class="deposit" data-ro="Avans: €70">Deposit: €70</p>
         </article>
 
       </div>
-
-      <h3 class="card-group-title">QA testing</h3>
+      <h3 class="card-group-title" data-ro="Testare QA">QA testing</h3>
       <div class="cards">
 
         <article class="card qa-card">
-          <h3 class="card-title">QA Small</h3>
+          <h3 class="card-title" data-ro="QA Mic">QA Small</h3>
           <p class="price">€10</p>
-          <p class="card-desc">One app or website, up to about 5 pages or features. Delivered within 1 day.</p>
+          <p class="card-desc" data-ro="O aplicație sau un site, până la circa 5 pagini sau funcționalități. Livrat în 1 zi.">One app or website, up to about 5 pages or features. Delivered within 1 day.</p>
         </article>
 
         <article class="card qa-card">
-          <h3 class="card-title">QA Medium</h3>
+          <h3 class="card-title" data-ro="QA Mediu">QA Medium</h3>
           <p class="price">€25</p>
-          <p class="card-desc">Up to about 15 pages or features. Delivered within 3 days.</p>
+          <p class="card-desc" data-ro="Până la circa 15 pagini sau funcționalități. Livrat în 3 zile.">Up to about 15 pages or features. Delivered within 3 days.</p>
         </article>
 
         <article class="card qa-card">
-          <h3 class="card-title">QA Large</h3>
+          <h3 class="card-title" data-ro="QA Mare">QA Large</h3>
           <p class="price">€50</p>
-          <p class="card-desc">Bigger apps. Delivered within 5 days. Anything larger is quoted before I start.</p>
+          <p class="card-desc" data-ro="Aplicații mai mari. Livrat în 5 zile. Pentru orice mai mare se face o ofertă înainte să încep.">Bigger apps. Delivered within 5 days. Anything larger is quoted before I start.</p>
         </article>
 
       </div>
-      <p class="qa-quote">Hands-on QA tester. I've tested, broken and verified fixes on many AI-built apps.</p>
-      <p class="note">Every QA tier gets a written test report with the bugs found and how to reproduce each. QA is paid in full before testing starts, and the report is delivered after payment is confirmed. QA payments are non-refundable once testing has started. Use a test account, never a real one.</p>
+      <p class="qa-quote" data-ro="Tester QA cu experiență practică. Am testat, am stricat și am verificat corectările pe multe aplicații construite cu AI.">Hands-on QA tester. I've tested, broken and verified fixes on many AI-built apps.</p>
+      <p class="note" data-ro="Fiecare nivel QA include un raport de testare scris, cu bug-urile găsite și cum se reproduce fiecare. QA se plătește integral înainte să înceapă testarea, iar raportul se livrează după ce plata este confirmată. Plățile QA sunt nerefundabile odată ce testarea a început. Folosește un cont de test, niciodată unul real.">Every QA tier gets a written test report with the bugs found and how to reproduce each. QA is paid in full before testing starts, and the report is delivered after payment is confirmed. QA payments are non-refundable once testing has started. Use a test account, never a real one.</p>
 
       <div class="addons" id="addons">
-        <h3 class="addons-title">Add-ons after delivery</h3>
+        <h3 class="addons-title" data-ro="Suplimente după livrare">Add-ons after delivery</h3>
         <ul class="addons-list">
-          <li><strong>Small addition: €10</strong> — a minor tweak, for example text, colours or one small option.</li>
-          <li><strong>Medium addition: €50</strong> — a new feature or screen.</li>
-          <li><strong>Big addition: €100</strong> — a major new feature or section.</li>
+          <li><strong data-ro="Supliment mic: €10">Small addition: €10</strong> — <span data-ro="o modificare minoră, de exemplu text, culori sau o opțiune mică.">a minor tweak, for example text, colours or one small option.</span></li>
+          <li><strong data-ro="Supliment mediu: €50">Medium addition: €50</strong> — <span data-ro="o funcționalitate sau un ecran nou.">a new feature or screen.</span></li>
+          <li><strong data-ro="Supliment mare: €100">Big addition: €100</strong> — <span data-ro="o funcționalitate sau o secțiune nouă, majoră.">a major new feature or section.</span></li>
         </ul>
-        <p class="addons-note">I decide the size of an addition and tell you the price before I start. Add-ons are paid in full before I begin.</p>
-        <p class="addons-note">Add-ons are for extras on finished, delivered work. They cannot be used to get a bigger project for a smaller price: if a request plus its add-ons grows beyond the tier it was ordered under, the price of the tier it has become applies. Changes agreed in writing before delivery stay inside the original scope and the 2 included fix rounds.</p>
+        <p class="addons-note" data-ro="Eu decid dimensiunea unui supliment și îți spun prețul înainte să încep. Suplimentele se plătesc integral înainte să încep.">I decide the size of an addition and tell you the price before I start. Add-ons are paid in full before I begin.</p>
+        <p class="addons-note" data-ro="Suplimentele sunt pentru extra-uri la lucrări finalizate și livrate. Nu pot fi folosite pentru a obține un proiect mai mare la un preț mai mic: dacă o cerere plus suplimentele ei depășește nivelul la care a fost comandată, se aplică prețul nivelului la care a ajuns. Modificările agreate în scris înainte de livrare rămân în domeniul original și în cele 2 runde de corectări incluse.">Add-ons are for extras on finished, delivered work. They cannot be used to get a bigger project for a smaller price: if a request plus its add-ons grows beyond the tier it was ordered under, the price of the tier it has become applies. Changes agreed in writing before delivery stay inside the original scope and the 2 included fix rounds.</p>
       </div>
 
       <div class="addons" id="maintenance">
-        <h3 class="addons-title">Maintenance, €20 per month per delivered project (optional)</h3>
-        <p class="addons-note">Keeps your software working when the operating system or its libraries update. I fix breakage caused by updates only if you pay for maintenance. Paid monthly in advance, stop any time. New features are add-ons. If a fix needs a major rework, I quote it separately. Best effort, no uptime guarantee. Without maintenance you can still order a one-time fix as a paid add-on.</p>
+        <h3 class="addons-title" data-ro="Mentenanță, €20 pe lună pentru fiecare proiect livrat (opțional)">Maintenance, €20 per month per delivered project (optional)</h3>
+        <p class="addons-note" data-ro="Ține software-ul tău funcțional când sistemul de operare sau bibliotecile lui se actualizează. Repar stricăciunile cauzate de actualizări doar dacă plătești mentenanța. Se plătește lunar în avans, poți opri oricând. Funcționalitățile noi sunt suplimente. Dacă o reparație necesită o refacere majoră, fac o ofertă separată. Efort maxim, fără garanție de disponibilitate. Fără mentenanță poți oricând comanda o reparație unică ca supliment plătit.">Keeps your software working when the operating system or its libraries update. I fix breakage caused by updates only if you pay for maintenance. Paid monthly in advance, stop any time. New features are add-ons. If a fix needs a major rework, I quote it separately. Best effort, no uptime guarantee. Without maintenance you can still order a one-time fix as a paid add-on.</p>
       </div>
     </div>
   </section>
 
   <section class="section" id="how-it-works" aria-labelledby="how-it-works-title">
     <div class="wrap">
-      <h2 id="how-it-works-title">How it works</h2>
+      <h2 id="how-it-works-title" data-ro="Cum funcționează">How it works</h2>
       <ol class="steps">
-        <li>Send your request using the checklist below.</li>
-        <li>I reply with the scope and price in writing.</li>
-        <li>You confirm and pay the deposit by bank transfer.</li>
-        <li>I build and test it, and send screenshots or a short demo video.</li>
-        <li>You pay the rest and I send the files once the payment has arrived.</li>
+        <li data-ro="Trimite cererea folosind lista de verificare de mai jos.">Send your request using the checklist below.</li>
+        <li data-ro="Răspund cu domeniul și prețul, în scris.">I reply with the scope and price in writing.</li>
+        <li data-ro="Confirmi și plătești avansul prin transfer bancar.">You confirm and pay the deposit by bank transfer.</li>
+        <li data-ro="Construiesc și testez, apoi trimit capturi de ecran sau un scurt videoclip demonstrativ.">I build and test it, and send screenshots or a short demo video.</li>
+        <li data-ro="Plătești restul și trimit fișierele când plata a ajuns.">You pay the rest and I send the files once the payment has arrived.</li>
       </ol>
     </div>
   </section>
 
   <section class="section" id="delivery-times" aria-labelledby="delivery-times-title">
     <div class="wrap">
-      <h2 id="delivery-times-title">Delivery and reply times</h2>
+      <h2 id="delivery-times-title" data-ro="Termene de livrare și de răspuns">Delivery and reply times</h2>
       <ul class="terms-list">
-        <li>Deadlines count from the day the scope is confirmed in writing <strong>and</strong> the deposit has arrived. Time spent waiting for you does not count.</li>
-        <li>Tier 1: up to 2 days. Tier 2: up to 4 days. Tier 3: up to 6 days. Tier 4 (games): agreed in writing with the scope. Often delivered faster.</li>
-        <li>QA: Small within 1 day, Medium within 3 days, Large within 5 days.</li>
-        <li>Reply time: usually within 24 hours, rarely up to 48 hours.</li>
+        <li data-ro="Termenele se calculează de la ziua în care domeniul este confirmat în scris ȘI avansul a ajuns. Timpul petrecut așteptându-te pe tine nu se ia în calcul.">Deadlines count from the day the scope is confirmed in writing <strong>and</strong> the deposit has arrived. Time spent waiting for you does not count.</li>
+        <li data-ro="Nivel 1: până la 2 zile. Nivel 2: până la 4 zile. Nivel 3: până la 6 zile. Nivel 4 (jocuri): se stabilește în scris odată cu domeniul. Deseori se livrează mai repede.">Tier 1: up to 2 days. Tier 2: up to 4 days. Tier 3: up to 6 days. Tier 4 (games): agreed in writing with the scope. Often delivered faster.</li>
+        <li data-ro="QA: Mic în 1 zi, Mediu în 3 zile, Mare în 5 zile.">QA: Small within 1 day, Medium within 3 days, Large within 5 days.</li>
+        <li data-ro="Timp de răspuns: de obicei în 24 de ore, rareori până la 48 de ore.">Reply time: usually within 24 hours, rarely up to 48 hours.</li>
       </ul>
     </div>
   </section>
-
   <section class="section" id="checklist" aria-labelledby="checklist-title">
     <div class="wrap">
-      <h2 id="checklist-title">Request checklist</h2>
-      <p class="section-intro">Put these five things in your first email:</p>
+      <h2 id="checklist-title" data-ro="Lista de verificare pentru cerere">Request checklist</h2>
+      <p class="section-intro" data-ro="Pune aceste cinci lucruri în primul tău e-mail:">Put these five things in your first email:</p>
       <ul class="checklist">
-        <li><strong>What it should do</strong></li>
-        <li><strong>What platform/browser/OS</strong> it runs on</li>
-        <li><strong>Any files, formats or accounts</strong> involved</li>
-        <li><strong>What is NOT included</strong></li>
-        <li><strong>Deadline</strong>, if any</li>
+        <li><strong data-ro="Ce ar trebui să facă">What it should do</strong></li>
+        <li><strong data-ro="Pe ce platformă/browser/sistem de operare">What platform/browser/OS</strong> <span data-ro="rulează">it runs on</span></li>
+        <li><strong data-ro="Orice fișiere, formate sau conturi">Any files, formats or accounts</strong> <span data-ro="implicate">involved</span></li>
+        <li><strong data-ro="Ce NU este inclus">What is NOT included</strong></li>
+        <li><strong data-ro="Termen limită">Deadline</strong>, <span data-ro="dacă există">if any</span></li>
       </ul>
-      <a class="btn btn-primary" data-mailto href="#contact">Request a job</a>
-      <p class="note">Opens your email app with this checklist prefilled.</p>
+      <a class="btn btn-primary" data-mailto href="#contact" data-ro="Cere un proiect">Request a job</a>
+      <p class="note" data-ro="Îți deschide aplicația de e-mail cu această listă deja completată.">Opens your email app with this checklist prefilled.</p>
       <noscript><p class="note">Enable JavaScript to see the email address and the prefilled request link.</p></noscript>
     </div>
   </section>
 
   <section class="section" id="payment" aria-labelledby="payment-title">
     <div class="wrap">
-      <h2 id="payment-title">Payment</h2>
-      <p><strong>Bank transfer (IBAN) is how I prefer to be paid.</strong> I accept bank transfer to a Romanian bank account, in EUR or RON. My IBAN and account holder name are sent by email after we agree the scope, and are never published on this site.</p>
-      <p>If a bank transfer is not possible for you, PayPal is available on request — goods and services only, not friends and family.</p>
-      <p>Prices are in EUR. Please pay in EUR, not USD. You pay all bank, conversion and PayPal fees, so I receive the full agreed amount. For international transfers choose the option where the sender pays all fees (OUR).</p>
-      <p>Files are delivered only after payment has fully arrived and cleared.</p>
+      <h2 id="payment-title" data-ro="Plată">Payment</h2>
+      <p><strong data-ro="Transferul bancar (IBAN) este modalitatea mea preferată de plată.">Bank transfer (IBAN) is how I prefer to be paid.</strong> <span data-ro="Accept transfer bancar într-un cont bancar din România, în EUR sau RON. IBAN-ul și numele titularului de cont se trimit prin e-mail după ce agream domeniul, și nu sunt publicate niciodată pe acest site.">I accept bank transfer to a Romanian bank account, in EUR or RON. My IBAN and account holder name are sent by email after we agree the scope, and are never published on this site.</span></p>
+      <p data-ro="Dacă transferul bancar nu este posibil pentru tine, PayPal este disponibil la cerere — doar goods and services, nu friends and family.">If a bank transfer is not possible for you, PayPal is available on request — goods and services only, not friends and family.</p>
+      <p data-ro="Prețurile sunt în EUR. Te rog plătește în EUR, nu în USD. Tu plătești toate comisioanele bancare, de conversie și PayPal, astfel încât eu să primesc întreaga sumă agreată. Pentru transferuri internaționale alege opțiunea în care expeditorul plătește toate comisioanele (OUR).">Prices are in EUR. Please pay in EUR, not USD. You pay all bank, conversion and PayPal fees, so I receive the full agreed amount. For international transfers choose the option where the sender pays all fees (OUR).</p>
+      <p data-ro="Fișierele se livrează doar după ce plata a sosit integral și s-a confirmat.">Files are delivered only after payment has fully arrived and cleared.</p>
     </div>
   </section>
 
   <section class="section" id="terms" aria-labelledby="terms-title">
     <div class="wrap">
-      <h2 id="terms-title">Terms</h2>
+      <h2 id="terms-title" data-ro="Termeni">Terms</h2>
 
-      <h3 class="terms-group-title">General</h3>
+      <h3 class="terms-group-title" data-ro="General">General</h3>
       <ul class="terms-list">
-        <li>Work is AI-assisted and delivered as-is.</li>
-        <li>No security, compliance or uptime guarantees.</li>
-        <li>I will not build medical, financial or legal apps, malware, or anything illegal or abusive.</li>
-        <li>The written scope agreed by email is the contract for the job.</li>
+        <li data-ro="Lucrarea este asistată de AI și se livrează ca atare (as-is).">Work is AI-assisted and delivered as-is.</li>
+        <li data-ro="Fără garanții de securitate, conformitate sau disponibilitate.">No security, compliance or uptime guarantees.</li>
+        <li data-ro="Nu construiesc aplicații medicale, financiare sau juridice, malware sau orice ilegal sau abuziv.">I will not build medical, financial or legal apps, malware, or anything illegal or abusive.</li>
+        <li data-ro="Domeniul agreat în scris prin e-mail este contractul pentru proiect.">The written scope agreed by email is the contract for the job.</li>
       </ul>
 
-      <h3 class="terms-group-title">Payment and cancellation</h3>
+      <h3 class="terms-group-title" data-ro="Plată și anulare">Payment and cancellation</h3>
       <ul class="terms-list">
-        <li>Files are sent only after final payment.</li>
-        <li>Add-ons are priced separately (see Add-ons after delivery).</li>
-        <li>Once I have started work, the deposit is non-refundable and work stops immediately if you cancel. You receive the unfinished work as it is.</li>
-        <li>If I cannot deliver what we agreed, your deposit is returned.</li>
+        <li data-ro="Fișierele se trimit doar după plata finală.">Files are sent only after final payment.</li>
+        <li data-ro="Suplimentele sunt prețuite separat (vezi Suplimente după livrare).">Add-ons are priced separately (see Add-ons after delivery).</li>
+        <li data-ro="Odată ce am început lucrarea, avansul este nerefundabil și lucrarea se oprește imediat dacă anulezi. Primești lucrarea nefinalizată așa cum este.">Once I have started work, the deposit is non-refundable and work stops immediately if you cancel. You receive the unfinished work as it is.</li>
+        <li data-ro="Dacă nu pot livra ce am agreat, avansul tău se returnează.">If I cannot deliver what we agreed, your deposit is returned.</li>
       </ul>
 
-      <h3 class="terms-group-title">Delivery and ownership</h3>
+      <h3 class="terms-group-title" data-ro="Livrare și proprietate">Delivery and ownership</h3>
       <ul class="terms-list">
-        <li>After full payment I deliver the finished software (executable, scripts or website files).</li>
-        <li>I give you the source code at no extra charge if you want it. Just ask.</li>
-        <li>After final payment you own the delivered files. A custom licence or ownership terms are made only at your request and quoted separately.</li>
-        <li>I may show non-confidential work in my portfolio unless you ask me not to.</li>
+        <li data-ro="După plata integrală livrez software-ul finalizat (executabil, scripturi sau fișierele site-ului).">After full payment I deliver the finished software (executable, scripts or website files).</li>
+        <li data-ro="Îți dau codul sursă fără costuri suplimentare dacă îl vrei. Doar cere.">I give you the source code at no extra charge if you want it. Just ask.</li>
+        <li data-ro="După plata finală fișierele livrate sunt ale tale. O licență personalizată sau termeni de proprietate se fac doar la cererea ta și se prețuiesc separat.">After final payment you own the delivered files. A custom licence or ownership terms are made only at your request and quoted separately.</li>
+        <li data-ro="Pot prezenta lucrări neconfidențiale în portofoliul meu, doar dacă îmi ceri să nu.">I may show non-confidential work in my portfolio unless you ask me not to.</li>
       </ul>
 
-      <h3 class="terms-group-title">Libraries and licences</h3>
+      <h3 class="terms-group-title" data-ro="Biblioteci și licențe">Libraries and licences</h3>
       <ul class="terms-list">
-        <li>Libraries I use keep their own licences. If a library is copyleft (for example GPL), you must follow its rules, which can include making your code open source.</li>
-        <li>I include a list of the main libraries and their licences, to the best of my knowledge.</li>
-        <li>A build with permissive-only libraries or minimal dependencies, so you can keep your code closed, is available at extra cost, quoted per job.</li>
-        <li>This is not legal advice.</li>
+        <li data-ro="Bibliotecile pe care le folosesc își păstrează propriile licențe. Dacă o bibliotecă este copyleft (de exemplu GPL), trebuie să respecți regulile ei, care pot include deschiderea codului tău (open source).">Libraries I use keep their own licences. If a library is copyleft (for example GPL), you must follow its rules, which can include making your code open source.</li>
+        <li data-ro="Includ o listă cu principalele biblioteci și licențele lor, din câte știu.">I include a list of the main libraries and their licences, to the best of my knowledge.</li>
+        <li data-ro="O versiune doar cu biblioteci permissive sau cu dependențe minimale, ca să poți păstra codul tău închis, este disponibilă contra cost, cu ofertă per proiect.">A build with permissive-only libraries or minimal dependencies, so you can keep your code closed, is available at extra cost, quoted per job.</li>
+        <li data-ro="Aceasta nu este consultanță juridică.">This is not legal advice.</li>
       </ul>
 
-      <h3 class="terms-group-title">Games</h3>
+      <h3 class="terms-group-title" data-ro="Jocuri">Games</h3>
       <ul class="terms-list">
-        <li>Game assets are either made by me with AI tools or supplied by you. Animations are supplied by you or made by me with AI.</li>
-        <li>If you supply assets, you confirm you have the rights to use them.</li>
-        <li>AI-generated assets are provided as-is and their legal status can vary by country and tool.</li>
+        <li data-ro="Elementele grafice ale jocurilor sunt fie create de mine cu instrumente AI, fie furnizate de tine. Animațiile sunt furnizate de tine sau create de mine cu AI.">Game assets are either made by me with AI tools or supplied by you. Animations are supplied by you or made by me with AI.</li>
+        <li data-ro="Dacă furnizezi tu elementele grafice, confirmi că ai drepturile de a le folosi.">If you supply assets, you confirm you have the rights to use them.</li>
+        <li data-ro="Elementele generate de AI se oferă ca atare (as-is), iar statutul lor legal poate varia în funcție de țară și instrument.">AI-generated assets are provided as-is and their legal status can vary by country and tool.</li>
       </ul>
 
-      <h3 class="terms-group-title">Keys, data and liability</h3>
+      <h3 class="terms-group-title" data-ro="Chei, date și răspundere">Keys, data and liability</h3>
       <ul class="terms-list">
-        <li>If I need an API key to test your software, use a test key that you can revoke. Never send passwords or real production keys.</li>
-        <li>Keys and files you send may be processed by third-party AI tools while I work. I remove keys from the project after testing and never include them in delivered files. Revoke or rotate any key after delivery.</li>
-        <li>You are responsible for any costs, charges or misuse linked to keys you give me.</li>
-        <li>As far as the law allows, my liability is limited to the amount you paid for the job. I am not responsible for losses caused by using the delivered software. Delivered as-is, no security or compliance guarantees. This is not legal advice.</li>
+        <li data-ro="Dacă am nevoie de o cheie API ca să testez software-ul tău, folosește o cheie de test pe care o poți revoca. Nu trimite niciodată parole sau chei reale de producție.">If I need an API key to test your software, use a test key that you can revoke. Never send passwords or real production keys.</li>
+        <li data-ro="Cheile și fișierele pe care mi le trimiți pot fi procesate de instrumente AI terțe în timp ce lucrez. Elimin cheile din proiect după testare și nu le includ niciodată în fișierele livrate. Revocă sau rotește orice cheie după livrare.">Keys and files you send may be processed by third-party AI tools while I work. I remove keys from the project after testing and never include them in delivered files. Revoke or rotate any key after delivery.</li>
+        <li data-ro="Ești responsabil pentru orice costuri, comisioane sau utilizări abuzive legate de cheile pe care mi le dai.">You are responsible for any costs, charges or misuse linked to keys you give me.</li>
+        <li data-ro="În măsura în care legea permite, răspunderea mea este limitată la suma plătită pentru proiect. Nu răspund pentru pierderile cauzate de utilizarea software-ului livrat. Se livrează ca atare (as-is), fără garanții de securitate sau conformitate. Aceasta nu este consultanță juridică.">As far as the law allows, my liability is limited to the amount you paid for the job. I am not responsible for losses caused by using the delivered software. Delivered as-is, no security or compliance guarantees. This is not legal advice.</li>
       </ul>
     </div>
   </section>
-
   <section class="section" id="samples" aria-labelledby="samples-title">
     <div class="wrap">
-      <h2 id="samples-title">Samples</h2>
-      <p class="section-intro">Built with AI tools, tested by hand.</p>
+      <h2 id="samples-title" data-ro="Exemple">Samples</h2>
+      <p class="section-intro" data-ro="Construite cu instrumente AI, testate manual.">Built with AI tools, tested by hand.</p>
       <div class="cards sample-cards">
 
         <article class="card sample-card">
           <h3 class="card-title">VoidDream</h3>
-          <p class="card-desc">Terminal file manager, Rust.</p>
-          <a class="card-link" href="https://github.com/Faded-Dream-Project/VoidDream" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          <p class="card-desc" data-ro="Manager de fișiere în terminal, Rust.">Terminal file manager, Rust.</p>
+          <a class="card-link" href="https://github.com/Faded-Dream-Project/VoidDream" target="_blank" rel="noopener noreferrer" data-ro="Vezi pe GitHub">View on GitHub</a>
         </article>
 
         <article class="card sample-card">
           <h3 class="card-title">Reverie-Engine</h3>
-          <p class="card-desc">Animated wallpaper engine, C.</p>
-          <a class="card-link" href="https://github.com/Faded-Dream-Project/Reverie-Engine" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          <p class="card-desc" data-ro="Motor de fundal animat (wallpaper), C.">Animated wallpaper engine, C.</p>
+          <a class="card-link" href="https://github.com/Faded-Dream-Project/Reverie-Engine" target="_blank" rel="noopener noreferrer" data-ro="Vezi pe GitHub">View on GitHub</a>
         </article>
 
         <article class="card sample-card">
           <h3 class="card-title">Neonfall</h3>
-          <p class="card-desc">2D cyberpunk city scene, C and raylib.</p>
-          <a class="card-link" href="https://github.com/Faded-Dream-Project/Neonfall" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          <p class="card-desc" data-ro="Scenă 2D de oraș cyberpunk, C și raylib.">2D cyberpunk city scene, C and raylib.</p>
+          <a class="card-link" href="https://github.com/Faded-Dream-Project/Neonfall" target="_blank" rel="noopener noreferrer" data-ro="Vezi pe GitHub">View on GitHub</a>
         </article>
 
         <article class="card sample-card">
           <h3 class="card-title">Nocturne</h3>
-          <p class="card-desc">C library for 2D and 3D games.</p>
-          <a class="card-link" href="https://github.com/Faded-Dream-Project/Nocturne" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          <p class="card-desc" data-ro="Bibliotecă C pentru jocuri 2D și 3D.">C library for 2D and 3D games.</p>
+          <a class="card-link" href="https://github.com/Faded-Dream-Project/Nocturne" target="_blank" rel="noopener noreferrer" data-ro="Vezi pe GitHub">View on GitHub</a>
         </article>
 
         <article class="card sample-card">
           <h3 class="card-title">Portfolio</h3>
-          <p class="card-desc">Portfolio site: projects, skills and contact.</p>
-          <a class="card-link" href="https://github.com/FemBoyGamerTechGuy/Portfolio" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          <p class="card-desc" data-ro="Site de portofoliu: proiecte, abilități și contact.">Portfolio site: projects, skills and contact.</p>
+          <a class="card-link" href="https://github.com/FemBoyGamerTechGuy/Portfolio" target="_blank" rel="noopener noreferrer" data-ro="Vezi pe GitHub">View on GitHub</a>
         </article>
 
       </div>
-      <p class="more-links">More on GitHub: <a href="https://github.com/Faded-Dream-Project" target="_blank" rel="noopener noreferrer">Faded-Dream-Project</a> · <a href="https://github.com/FemBoyGamerTechGuy" target="_blank" rel="noopener noreferrer">FemBoyGamerTechGuy</a> · <a href="https://github.com/FemBoyGamerTechGuy/Portfolio" target="_blank" rel="noopener noreferrer">Portfolio</a></p>
+      <p class="more-links"><span data-ro="Mai multe pe GitHub:">More on GitHub:</span> <a href="https://github.com/Faded-Dream-Project" target="_blank" rel="noopener noreferrer">Faded-Dream-Project</a> · <a href="https://github.com/FemBoyGamerTechGuy" target="_blank" rel="noopener noreferrer">FemBoyGamerTechGuy</a> · <a href="https://github.com/FemBoyGamerTechGuy/Portfolio" target="_blank" rel="noopener noreferrer">Portfolio</a></p>
     </div>
   </section>
 
@@ -300,56 +311,56 @@
       <h2 id="faq-title">FAQ</h2>
       <div class="faq-list">
         <details>
-          <summary>Do you write the code yourself?</summary>
-          <p>No. The work is AI-assisted development: I write detailed specs, direct AI coding tools, and test everything by hand.</p>
+          <summary data-ro="Scrii tu codul?">Do you write the code yourself?</summary>
+          <p data-ro="Nu. Lucrarea este dezvoltare asistată de AI: scriu specificații detaliate, direcționez instrumente AI de programare și testez totul manual.">No. The work is AI-assisted development: I write detailed specs, direct AI coding tools, and test everything by hand.</p>
         </details>
         <details>
-          <summary>Will it be secure?</summary>
-          <p>Not guaranteed unless we agree on it separately. Tier 1 deliveries are a first working version and are not hardened.</p>
+          <summary data-ro="Va fi securizat?">Will it be secure?</summary>
+          <p data-ro="Nu este garantat decât dacă agream asta separat. Livrările de Nivel 1 sunt o primă versiune funcțională și nu sunt securizate.">Not guaranteed unless we agree on it separately. Tier 1 deliveries are a first working version and are not hardened.</p>
         </details>
         <details>
-          <summary>What if I want changes?</summary>
-          <p>Every tier includes up to 2 rounds of fixes inside the agreed scope. After that, changes count as new features and are extra.</p>
+          <summary data-ro="Ce fac dacă vreau modificări?">What if I want changes?</summary>
+          <p data-ro="Fiecare nivel include până la 2 runde de corectări în cadrul domeniului agreat. După aceea, modificările sunt funcționalități noi și se plătesc extra.">Every tier includes up to 2 rounds of fixes inside the agreed scope. After that, changes count as new features and are extra.</p>
         </details>
         <details>
-          <summary>Can I see it before paying the rest?</summary>
-          <p>Yes — I send screenshots or a short demo video before you pay the rest.</p>
+          <summary data-ro="Pot vedea înainte să plătesc restul?">Can I see it before paying the rest?</summary>
+          <p data-ro="Da — trimit capturi de ecran sau un scurt videoclip demonstrativ înainte să plătești restul.">Yes — I send screenshots or a short demo video before you pay the rest.</p>
         </details>
         <details>
-          <summary>How long does it take?</summary>
-          <p>Tier 1: up to 2 days, Tier 2: up to 4 days, Tier 3: up to 6 days, Tier 4: agreed in writing. Often delivered faster. QA: 1, 3 or 5 days by size. Deadlines count from confirmed scope plus deposit.</p>
+          <summary data-ro="Cât durează?">How long does it take?</summary>
+          <p data-ro="Nivel 1: până la 2 zile, Nivel 2: până la 4 zile, Nivel 3: până la 6 zile, Nivel 4: se stabilește în scris. Deseori se livrează mai repede. QA: 1, 3 sau 5 zile, după mărime. Termenele se calculează de la domeniul confirmat plus avans.">Tier 1: up to 2 days, Tier 2: up to 4 days, Tier 3: up to 6 days, Tier 4: agreed in writing. Often delivered faster. QA: 1, 3 or 5 days by size. Deadlines count from confirmed scope plus deposit.</p>
         </details>
         <details>
-          <summary>Do I get the source code?</summary>
-          <p>Yes — free on request, at no extra charge. After final payment you own the delivered files.</p>
+          <summary data-ro="Primesc codul sursă?">Do I get the source code?</summary>
+          <p data-ro="Da — gratuit la cerere, fără costuri extra. După plata finală fișierele livrate sunt ale tale.">Yes — free on request, at no extra charge. After final payment you own the delivered files.</p>
         </details>
         <details>
-          <summary>Can I use it commercially?</summary>
-          <p>Yes, after final payment. But you must follow the licences of the libraries used — a copyleft library (for example GPL) can require your code to be open source.</p>
+          <summary data-ro="Pot să-l folosesc comercial?">Can I use it commercially?</summary>
+          <p data-ro="Da, după plata finală. Dar trebuie să respecți licențele bibliotecilor folosite — o bibliotecă copyleft (de exemplu GPL) poate cere ca codul tău să fie open source.">Yes, after final payment. But you must follow the licences of the libraries used — a copyleft library (for example GPL) can require your code to be open source.</p>
         </details>
         <details>
-          <summary>What do I do about API keys?</summary>
-          <p>Send a test key you can revoke, never a real production key or password. I remove keys after testing and never include them in delivered files. Revoke or rotate the key after delivery.</p>
+          <summary data-ro="Ce fac cu cheile API?">What do I do about API keys?</summary>
+          <p data-ro="Trimite o cheie de test pe care o poți revoca, niciodată o cheie reală de producție sau o parolă. Elimin cheile după testare și nu le includ în fișierele livrate. Revocă sau rotește cheia după livrare.">Send a test key you can revoke, never a real production key or password. I remove keys after testing and never include them in delivered files. Revoke or rotate the key after delivery.</p>
         </details>
         <details>
-          <summary>Who pays the fees?</summary>
-          <p>You do. Please pay in EUR; you cover all bank, conversion and PayPal fees so I receive the full agreed amount. For international transfers pick the sender-pays option (OUR).</p>
+          <summary data-ro="Cine plătește comisioanele?">Who pays the fees?</summary>
+          <p data-ro="Tu. Te rog plătește în EUR; tu acoperi toate comisioanele bancare, de conversie și PayPal, ca eu să primesc întreaga sumă agreată. Pentru transferuri internaționale alege varianta în care expeditorul plătește (OUR).">You do. Please pay in EUR; you cover all bank, conversion and PayPal fees so I receive the full agreed amount. For international transfers pick the sender-pays option (OUR).</p>
         </details>
         <details>
-          <summary>How do I pay?</summary>
-          <p>Bank transfer (IBAN) to a Romanian bank account first. PayPal is available on request if a transfer is not possible for you — goods and services only.</p>
+          <summary data-ro="Cum plătesc?">How do I pay?</summary>
+          <p data-ro="Transfer bancar (IBAN) într-un cont din România, ca primă opțiune. PayPal este disponibil la cerere dacă transferul nu îți este posibil — doar goods and services.">Bank transfer (IBAN) to a Romanian bank account first. PayPal is available on request if a transfer is not possible for you — goods and services only.</p>
         </details>
         <details>
-          <summary>Can I add things after the work is done?</summary>
-          <p>Yes. Add-ons after delivery: small €10, medium €50, big €100. I decide the size of an addition and tell you the price before I start; add-ons are paid in full before I begin. They are for extras on finished, delivered work, not for growing a project past the tier it was ordered under.</p>
+          <summary data-ro="Pot adăuga lucruri după ce lucrarea e gata?">Can I add things after the work is done?</summary>
+          <p data-ro="Da. Suplimente după livrare: mic €10, mediu €50, mare €100. Eu decid dimensiunea unui supliment și îți spun prețul înainte să încep; suplimentele se plătesc integral înainte să încep. Sunt pentru extra-uri la lucrări finalizate și livrate, nu pentru a crește un proiect peste nivelul la care a fost comandat.">Yes. Add-ons after delivery: small €10, medium €50, big €100. I decide the size of an addition and tell you the price before I start; add-ons are paid in full before I begin. They are for extras on finished, delivered work, not for growing a project past the tier it was ordered under.</p>
         </details>
         <details>
-          <summary>Why should I trust that it works?</summary>
-          <p>Because I test before I ship. I work fast, and I test everything by hand before I deliver anything. A lot of AI-built software gets shipped without being tested properly; I don't ship software I haven't tested.</p>
+          <summary data-ro="De ce să am încredere că funcționează?">Why should I trust that it works?</summary>
+          <p data-ro="Pentru că testez înainte să livrez. Lucrez repede și testez totul manual înainte să livrez orice. Mult software construit cu AI este livrat fără testare corespunzătoare; eu nu livrez software pe care nu l-am testat.">Because I test before I ship. I work fast, and I test everything by hand before I deliver anything. A lot of AI-built software gets shipped without being tested properly; I don't ship software I haven't tested.</p>
         </details>
         <details>
-          <summary>Do you do ongoing work?</summary>
-          <p>I offer optional maintenance at €20 per month (see Maintenance). I don't take on large ongoing development work right now.</p>
+          <summary data-ro="Accepți lucrări continue?">Do you do ongoing work?</summary>
+          <p data-ro="Ofer mentenanță opțională la €20 pe lună (vezi Mentenanță). Nu preiau proiecte mari de dezvoltare continuă în acest moment.">I offer optional maintenance at €20 per month (see Maintenance). I don't take on large ongoing development work right now.</p>
         </details>
       </div>
     </div>
@@ -357,11 +368,11 @@
 
   <section class="section" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <h2 id="contact-title">Contact</h2>
-      <p>Email me your request with the checklist above. I reply with the scope and price in writing.</p>
+      <h2 id="contact-title" data-ro="Contact">Contact</h2>
+      <p data-ro="Trimite-mi cererea pe e-mail, cu lista de verificare de mai sus. Răspund cu domeniul și prețul, în scris.">Email me your request with the checklist above. I reply with the scope and price in writing.</p>
       <div class="contact-email" id="emailBox" hidden>
-        <p class="email-line"><span class="email-label">Email:</span> <span class="email-address" id="emailText"></span></p>
-        <button type="button" class="btn btn-small" id="copyEmail" aria-live="polite">Copy email</button>
+        <p class="email-line"><span class="email-label" data-ro="E-mail:">Email:</span> <span class="email-address" id="emailText"></span></p>
+        <button type="button" class="btn btn-small" id="copyEmail" aria-live="polite" data-ro="Copiază e-mailul">Copy email</button>
       </div>
       <noscript><p class="note">Enable JavaScript to see the email address.</p></noscript>
     </div>
@@ -371,9 +382,12 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>FemBoyGamerTechGuy — AI-assisted development and hands-on QA testing.</p>
+    <p data-ro="FemBoyGamerTechGuy — dezvoltare asistată de AI și testare QA practică.">FemBoyGamerTechGuy — AI-assisted development and hands-on QA testing.</p>
   </div>
 </footer>
 
 </body>
 </html>
+
+
+
